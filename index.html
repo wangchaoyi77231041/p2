@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find your favorite plant</title>
+  <link rel="stylesheet" href="plantUI.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  
+  <header>
+    <div class="header-container">
+      <h1>Find your favorite plant</h1>
+      <p>Explore and discover your ideal plant companion</p>
+    </div>
+  </header>
+  <main>
+    <section class="plants-gallery">
+      <h2>Plant selection</h2>
+      <div class="plants-grid">
+        <div class="plant-card">
+          <img src="plants-gallery/plant1.jpg" alt="succulent">
+          <p>succulent</p>
+        </div>
+        <div class="plant-card">
+          <img src="plants-gallery/plant2.jpg" alt="Pothos">
+          <p>Pothos</p>
+        </div>
+        <div class="plant-card">
+          <img src="plants-gallery/plant3.jpg" alt="Monstera">
+          <p>Monstera</p>
+        </div>
+        <div class="plant-card">
+          <img src="plants-gallery/plant4.jpg" alt="jasmine">
+          <p>jasmine</p>
+        </div>
+        <div class="plant-card">
+          <img src="plants-gallery/plant5.jpg" alt="Tiger orchid">
+          <p>Tiger orchid</p>
+        </div>
+        <div class="plant-card">
+          <img src="plants-gallery/plant6.jpg" alt="Ficus pandurata">
+          <p>Ficus pandurata</p>
+        </div>
+      </div>
+    </section>
+    <section class="cta-section">
+      <button id="login-btn" class="btn">
+        <i class="fas fa-sign-in-alt"></i> Login/Explore
+      </button>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Find your favorite plant| Discover the beauty of plants</p>
+  </footer>
+
+  <div id="typeform-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <div 
+        class="typeform-container" 
+        data-tf-widget="UIkwXEMu" 
+        data-tf-opacity="100" 
+        data-tf-iframe-props="title=植物网站登录表单" 
+        style="width:100%;height:500px;"
+      ></div>
+    </div>
+  </div>
+
+
+  <script src="//embed.typeform.com/next/embed.js"></script>
+  <script>
+
+    const modal = document.getElementById('typeform-modal');
+    const loginBtn = document.getElementById('login-btn');
+    const closeBtn = document.querySelector('.close-btn');
+
+
+    loginBtn.addEventListener('click', () => {
+      modal.style.display = 'block';
+    });
+
+
+    closeBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
